@@ -14,10 +14,11 @@ export default function Configurator() {
     </div>
   );
   return (
-    <section id="config" className="sec alt">
+    <section id="config" className="sec">
       <div className="wrap two">
-        <div>
-          <h2>Narxini hisoblang</h2>
+        <div className="rv">
+          <span className="badge">Narx</span>
+          <h2>Narxini <span className="grad">hisoblang</span></h2>
           <p className="lead">O'lcham, ekin va jihozlashni tanlang, taxminiy narx shu zahoti chiqadi.</p>
           <dl className="res">
             <div><dt>Maydon</dt><dd>{area} m²</dd></div>
@@ -26,7 +27,7 @@ export default function Configurator() {
           </dl>
           <p className="small">Narx taxminiy. Aniq smetani yeringizni ko'rgandan keyin beramiz.</p>
         </div>
-        <div className="card cfg">
+        <div className="box cfg rv">
           {opt('len', "O'lchami (eni × uzunligi)")}
           {opt('crop', 'Ekin')}
           {opt('pkg', 'Jihozlash')}
