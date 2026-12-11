@@ -1,7 +1,7 @@
 import { CFG, TEL } from './config.js';
 
 // photos are frames from the Groway demo video (public/img)
-const Img = ({ src, alt, ...p }) => <img src={`img/${src}.jpg`} alt={alt} loading="lazy" decoding="async" {...p} />;
+const Img = ({ src, alt, ...p }) => <img src={`img/${src}.webp`} alt={alt} loading="lazy" decoding="async" {...p} />;
 
 export function Nav() {
   return (
@@ -44,7 +44,7 @@ export function Hero() {
             <li><b>Avtomatik qoidalar</b>Groway o'zi kuzatadi</li>
           </ul>
         </div>
-        <Img src="hero" alt="Issiqxona ichida planshetda Groway ilovasi" width="1280" height="720" loading="eager" fetchpriority="high" />
+        <Img src="hero" srcSet="img/hero-640.webp 640w, img/hero.webp 1100w" sizes="(max-width: 900px) 100vw, 560px" alt="Issiqxona ichida planshetda Groway ilovasi" width="1280" height="720" loading="eager" fetchpriority="high" />
       </div>
     </section>
   );
