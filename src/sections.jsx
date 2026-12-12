@@ -23,11 +23,7 @@ const Ic = ({ n, s = 20 }) => (
 );
 const Logo = () => (
   <a className="logo" href="#top">
-    <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
-      <path d="M4 26V14a12 12 0 0 1 24 0v12z" fill="none" stroke="#22c55e" strokeWidth="2.5" />
-      <path d="M16 26c0-6 1-10 7-12-1 6-3 9-7 10" fill="#22c55e" />
-      <path d="M16 26c0-4-1-7-5-8 0 4 2 6 5 7" fill="#86efac" />
-    </svg>
+    <img src="./img/logo.png" width="40" height="40" alt="" />
     groway
   </a>
 );

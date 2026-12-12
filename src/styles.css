@@ -31,6 +31,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--g2);outline-offset:
 .nav{position:fixed;inset:0 0 auto;z-index:20;background:rgba(4,16,11,.8);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
 .nav-in{display:flex;align-items:center;gap:32px;height:66px}
 .logo{display:flex;align-items:center;gap:9px;font-size:22px;font-weight:800;letter-spacing:-.03em}
+.logo img{background:none}
 .links{display:flex;gap:26px;margin:0 auto;font-size:15px;font-weight:600;color:var(--mute)}
 .links a:hover{color:var(--ink)}
 

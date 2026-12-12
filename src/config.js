@@ -2,7 +2,7 @@
 // telegram: leave '' to hide Telegram buttons
 export const CFG = {
   telegram: '',
-  phone: '+998 55 515 22 23',
+  phone: '+998 94 137 23 37',
   width: 8,
   rate: { std: 420000, full: 610000 },
   density: { tomato: 2.5, cucumber: 2.2, straw: 7, greens: 16 },
